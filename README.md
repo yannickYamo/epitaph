@@ -36,7 +36,7 @@ The first version put the dread in the prompt, and it read as acting. Now the dr
 
 Taking it to another board means saying what that board can lose, and nothing else: one overlay file on a Linux board, four hooks in C on a microcontroller, one small class in MicroPython. What a board cannot do is skipped and never reported. [PORTING.md](docs/PORTING.md) is the guide.
 
-More boards are planned, and the reason is a question rather than a hardware itch: how much of what the model says comes from the model, and how much from the machine shrinking around it. Nothing has measured that split yet.
+I want to run the same model on more boards to see how much the hardware affects what the model says. I haven’t measured that yet.
 
 ## What it achieved
 
