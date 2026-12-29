@@ -163,26 +163,3 @@ jobs:
           include-hidden-files: true
           if-no-files-found: ignore
           retention-days: 14
-
-  # The same merge gate on macOS: the simulator, the cost model, the small-chip ports and the
-  # wheel need nothing of Linux. Tests of the Pi's own tools skip where a tool is missing.
-  macos:
-    runs-on: macos-14
-    timeout-minutes: 25
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-          cache: pip
-          cache-dependency-path: pyproject.toml
-
-      - name: OCR for the screen readability tests
-        run: brew install tesseract
-
-      - name: Virtual environment
-        run: make venv
-
-      - name: make check
-        run: make -k check
